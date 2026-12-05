@@ -162,3 +162,9 @@ details[open] .chev { transform: rotate(180deg); }
 :lang(hi) h1, :lang(hi) h2, :lang(hi) h3, :lang(hi) .font-display { font-weight: 700; line-height: 1.35; }
 :lang(hi) body, :lang(hi) p, :lang(hi) li, :lang(hi) td { line-height: 1.7; }
 :lang(zh) p, :lang(zh) li, :lang(zh) td { line-height: 1.8; }
+
+/* why-mwr.html: 17 advantages (cards sit inside a .reveal item, so the hover lift is on the inner card) */
+.adv-card { transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s ease; }
+.adv-card:hover { transform: translateY(-6px); box-shadow: 0 22px 44px -16px rgba(8,41,63,.5); }
+.adv-card:hover .adv-ic { animation: wiggle .7s ease-in-out; }
+@media (prefers-reduced-motion: reduce) { .adv-card:hover { transform: none; } .adv-card:hover .adv-ic { animation: none; } }
