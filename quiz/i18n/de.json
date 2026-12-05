@@ -1,0 +1,196 @@
+{
+ "q": {
+  "Q1": "Reist du gern oder träumst du davon, öfter zu reisen?",
+  "Q2": "Warst du im letzten Jahr mindestens einmal im Urlaub?",
+  "Q3": "Nervt es dich, dass du bei der Buchung eines Hotels oder einer Reise überhöhte Preise zahlst?",
+  "Q4": "Würdest du gern öfter reisen, wenn es günstiger wäre?",
+  "Q5": "Hast du eine Liste mit Orten, zu denen du schon lange reisen möchtest, es aber wegen des Preises aufschiebst?",
+  "Q6": "Nutzt du Seiten wie Booking, Skyscanner oder Aviasales, um Preise zu vergleichen?",
+  "Q7": "Hast du schon einmal den Preis desselben Hotels auf verschiedenen Plattformen verglichen?",
+  "Q8": "Kennst du das Gefühl: „Ich habe es günstiger gefunden, nachdem ich schon gebucht hatte“?",
+  "Q9": "Hättest du gern Zugang zu Großhandelspreisen für Hotels, wie sie Reisebüros bekommen?",
+  "Q10": "Möchtest du erfahren, wie du weltweit bis zu 70 % bei Hotels sparen kannst?",
+  "Q11": "Hast du ein stabiles Einkommen (Gehalt, eigenes Geschäft, Freiberuf)?",
+  "Q12": "Kannst du 50–100 Euro für ein Abo einplanen, ohne dein Budget stark zu belasten?",
+  "Q13": "Hast du schon einmal kostenpflichtige Abos abgeschlossen (Netflix, Fitnessstudio, Kurse, Dienste)?",
+  "Q14": "Verstehst du den Unterschied zwischen „Ausgabe“ und „Investition, die sich auszahlt“?",
+  "Q15": "Würdest du einen Kauf in Betracht ziehen, wenn er sich schon auf der ersten Reise auszahlt?",
+  "Q16": "Ist es dir wichtig, konkrete Zahlen zur Ersparnis zu sehen, bevor du bezahlst?",
+  "Q17": "Hast du eine Bankkarte für Online-Zahlungen?",
+  "Q18": "Entscheidest du dich schnell für einen Kauf, wenn du einen klaren Vorteil siehst?",
+  "Q19": "Wärst du bereit, heute oder morgen ein Abo abzuschließen, wenn du vom Nutzen überzeugt bist?",
+  "Q20": "Hast du gerade Geld „für Reisen“ zurückgelegt?",
+  "Q21": "Interessiert dich nicht nur das Sparen auf Reisen, sondern auch das Verdienen damit?",
+  "Q22": "Suchst du gerade aktiv nach einer zusätzlichen Einkommensquelle?",
+  "Q23": "Würdest du gern etwas verdienen, indem du empfiehlst, was du selbst nutzt?",
+  "Q24": "Hast du einen Bekanntenkreis, der auch gern reist?",
+  "Q25": "Wärst du bereit, 3–5 Stunden pro Woche in den Aufbau eines Zusatzeinkommens zu stecken?",
+  "Q26": "Reicht es dir, dass sich das Abo durch deine eigenen Reisen selbst bezahlt macht?",
+  "Q27": "Würdest du den Service einem Freund empfehlen, wenn er dir gefällt, auch ohne Bonus?",
+  "Q28": "Ist es dir wichtig, dass ein Produkt einen verständlichen persönlichen Bereich und Support hat?",
+  "Q29": "Hast du schon früher Reiseclubs oder ähnliche Dienste ausprobiert?",
+  "Q30": "Möchtest du wissen, wie das Bonusprogramm genau funktioniert?",
+  "Q31": "Kennst du das Format von „Club“- oder Partnerprogrammen (nicht unbedingt MWR)?",
+  "Q32": "Hattest du schon einmal Erfahrung mit Network-Marketing (egal bei welchem Unternehmen)?",
+  "Q33": "War diese Erfahrung eher positiv?",
+  "Q34": "Schreckt dich schon das Wort „Network-Marketing“ an sich ab?",
+  "Q35": "Ist dir das Produkt selbst (Ersparnis auf Reisen) wichtiger als das Geschäftsmodell drumherum?",
+  "Q36": "Weißt du, dass man auch nur die Rabatte nutzen kann, ohne überhaupt etwas zu verkaufen?",
+  "Q37": "Bist du bereit, das Produkt zuerst selbst auszuprobieren und erst danach über Einnahmen damit zu entscheiden?",
+  "Q38": "Sind dir Bewertungen echter Menschen wichtig, die den Service schon nutzen?",
+  "Q39": "Bist du bereit, dir eine kurze Präsentation anzusehen, um zu verstehen, wie alles wirklich funktioniert?",
+  "Q40": "Entscheidest du selbst, oder musst du vor einem Kauf noch jemanden fragen?",
+  "Q41": "Wenn du ein gutes Angebot siehst, handelst du meist sofort oder schiebst du es auf?",
+  "Q42": "Gefällt es dir, einer der Ersten zu sein, die etwas Neues und Lohnendes ausprobieren?",
+  "Q43": "Motiviert dich ein zeitlich begrenztes Angebot (Aktion, Startbonus)?",
+  "Q44": "Machst du dieses Quiz mit der Absicht, wirklich durchzublicken, und nicht nur aus Neugier?",
+  "Q45": "Bist du bereit, 15 Minuten für ein kurzes Gespräch mit einem Manager zu investieren, wenn das Angebot gut ist?",
+  "Q46": "Was ist dir angenehmer: ein Anruf, ein Messenger oder Video?",
+  "Q47": "Bist du gerade wirklich auf der Suche nach neuen Möglichkeiten (nicht nur aus bloßer Neugier)?",
+  "Q48": "Hast du ein konkretes Datum oder einen Anlass (Urlaub, Jahrestag, Jubiläum), für den du eine Reise planen möchtest?",
+  "Q49": "Bist du bereit, dich innerhalb der nächsten 48 Stunden zu entscheiden, wenn du siehst, dass das Angebot zu dir passt?",
+  "Q50": "Bewerte auf einer Skala von 1 bis 10, wie sehr dich das Thema gerade interessiert",
+  "Q51": "Hast du schon einmal von Reise-Clubabos gehört (egal, von welchen)?",
+  "Q52": "Hast du im Kopf einen Vergleich: „normale Buchung“ vs. „Clubpreis“?",
+  "Q53": "Wäre es für dich nützlich, ein echtes Beispiel für die Ersparnis bei einem konkreten Hotel zu sehen?",
+  "Q54": "Nutzt du Treueprogramme von Hotels oder Fluggesellschaften?",
+  "Q55": "Was ist dir wichtiger: Bonuspunkte/Meilen sammeln oder sofort ein niedriger Preis?",
+  "Q56": "Bist du zufrieden damit, wie viel du aktuell für Reisen bezahlst?",
+  "Q57": "Bist du bereit, den Preis deiner nächsten Reise über das Clubsystem und auf einer normalen Seite zu vergleichen?",
+  "Q58": "Hast du in den nächsten 3–6 Monaten eine Reise geplant?",
+  "Q59": "Wenn du bei dieser Reise 300–500 Euro sparen würdest, wäre das für dich spürbar?",
+  "Q60": "Möchtest du den genauen Preis und die Bedingungen von TURBO gleich jetzt erfahren?",
+  "Q61": "Hast du einen großen Bekanntenkreis (Freunde, Kollegen, Follower)?",
+  "Q62": "Teilst du oft Entdeckungen (Rabatte, Life-Hacks) mit deinem Umfeld?",
+  "Q63": "Würde es dich freuen, wenn Freunde dir dafür danken, dass du ihnen gezeigt hast, wie man spart?",
+  "Q64": "Nutzt du einen guten Vorteil lieber still für dich allein?",
+  "Q65": "Hast du 2–3 Menschen, denen du einen vorteilhaften Service bestimmt empfehlen würdest?",
+  "Q66": "Spricht dich die Idee an, „zusammen mit Freunden günstiger zu reisen“?",
+  "Q67": "Hast du Social Media, wo du Reisen und Fotos teilst?",
+  "Q68": "Bist du bereit, für dein Umfeld ein Vorbild zu sein und es als Erstes auszuprobieren?",
+  "Q69": "Ist es dir wichtig, dass das Unternehmen einen klaren Ansprechpartner oder Support hat, der deine Sprache spricht?",
+  "Q70": "Vertraust du persönlichen Empfehlungen von Bekannten mehr als Werbung?",
+  "Q71": "Wie viel Zeit pro Woche bist du bereit, in eine neue Quelle für Ersparnis oder Einkommen zu stecken?",
+  "Q72": "Passt dir das Format „einmal einrichten und einfach nutzen“, ohne aktives Zutun?",
+  "Q73": "Bist du bereit, dir ein kurzes Video (10–15 Minuten) anzusehen, wie alles funktioniert?",
+  "Q74": "Bist du bereit, dir in der ersten Woche Zeit für ein vollständiges Onboarding und Training zu nehmen?",
+  "Q75": "Lernst du lieber selbstständig mit Materialien oder mit einem Mentor?",
+  "Q76": "Arbeitest du oder führst du dein Geschäft mit flexiblen oder mit festen Zeiten?",
+  "Q77": "Hast du Erfahrung mit Remote-Arbeit oder Online-Tools (Zoom, Messenger, Social Media)?",
+  "Q78": "Bist du bereit, diese Woche mindestens 20–30 Minuten für ein Gespräch mit einem Manager einzuplanen?",
+  "Q79": "Wäre es für dich in Ordnung, wenn Anmeldung und Start weniger als 15 Minuten dauern?",
+  "Q80": "Bist du bereit, den Service gleich nach der Anmeldung zu nutzen, ohne langes Zögern?",
+  "Q81": "Weißt du, dass es bei TURBO gerade Startbedingungen gibt, die nicht ewig gelten?",
+  "Q82": "Motiviert es dich, wenn es eine klare Frist für die Entscheidung gibt?",
+  "Q83": "Bist du bereit, innerhalb der nächsten 24 Stunden einen Beratungstermin zu buchen?",
+  "Q84": "Wenn dir gezeigt wird, dass der Vorteil offensichtlich ist: Bist du bereit, TURBO direkt im Gespräch abzuschließen?",
+  "Q85": "Musst du „eine Nacht darüber schlafen“, oder entscheidest du im Moment?",
+  "Q86": "Gibt es etwas (außer Geld), das dich heute von einer Entscheidung abhalten könnte?",
+  "Q87": "Was genau weckt Zweifel: der Preis, das Vertrauen in das Unternehmen oder etwas anderes?",
+  "Q88": "Soll ein Manager deine konkreten Fragen persönlich beantworten?",
+  "Q89": "Wäre es für dich in Ordnung, 3 Tage zum Kennenlernen des persönlichen Bereichs zu haben, bevor du voll bezahlst?",
+  "Q90": "Bist du bereit, jetzt gleich eine persönliche Berechnung deines Vorteils mit TURBO zu erhalten?",
+  "Q91": "Bestätige: Dich interessiert das Sparen auf Reisen.",
+  "Q92": "Bestätige: Du hast die finanziellen Möglichkeiten für ein Abo.",
+  "Q93": "Bestätige: Das Format eines Club-/Netzwerkprogramms schreckt dich nicht ab.",
+  "Q94": "Bestätige: Du bist bereit, den Service bald auszuprobieren (nicht „irgendwann“).",
+  "Q95": "Bestätige: Du entscheidest selbst über den Kauf (oder fast immer).",
+  "Q96": "Bestätige: Du hast einen Anlass oder eine geplante Reise in den kommenden Monaten.",
+  "Q97": "Bestätige: Dir ist die Möglichkeit wichtig, mit Empfehlungen zu verdienen, nicht nur die persönliche Ersparnis.",
+  "Q98": "Bestätige: Du möchtest eine persönliche Beratung zu TURBO.",
+  "Q99": "Bestätige: Wenn dir die Bedingungen passen, bist du bereit, das Abo innerhalb von 48 Stunden abzuschließen.",
+  "Q100": "Fast geschafft! Hinterlasse deinen Kontakt, dann zeige ich dir dein Ergebnis."
+ },
+ "o": {
+  "Q40": {
+   "self": "Ich entscheide selbst",
+   "consult": "Ich muss mich beraten"
+  },
+  "Q41": {
+   "now": "Sofort",
+   "later": "Ich schiebe es auf"
+  },
+  "Q46": {
+   "call": "Per Anruf",
+   "messenger": "Im Messenger",
+   "video": "Per Video"
+  },
+  "Q50": {
+   "high": "7 oder höher",
+   "low": "Unter 7"
+  },
+  "Q55": {
+   "price": "Sofort ein niedriger Preis",
+   "bonus": "Bonuspunkte"
+  },
+  "Q71": {
+   "lt1": "Weniger als eine Stunde",
+   "h1_3": "1–3 Stunden",
+   "gt3": "Mehr als 3 Stunden"
+  },
+  "Q75": {
+   "self": "Selbstständig mit Materialien",
+   "mentor": "Mit einem Mentor"
+  },
+  "Q76": {
+   "flexible": "Flexible Zeiten",
+   "fixed": "Feste Zeiten"
+  },
+  "Q85": {
+   "moment": "Im Moment",
+   "time": "Ich brauche Zeit"
+  },
+  "Q86": {
+   "none": "Nein, nichts",
+   "doubts": "Ja, ich habe Zweifel"
+  },
+  "Q87": {
+   "price": "Der Preis",
+   "trust": "Vertrauen in das Unternehmen",
+   "other": "Etwas anderes"
+  }
+ },
+ "ui": {
+  "yes": "Ja",
+  "no": "Nein",
+  "back": "Zurück",
+  "restart": "Neu starten",
+  "progress": "Quiz-Fortschritt",
+  "name": "Name",
+  "phone": "Telefon",
+  "telegram": "Telegram",
+  "contactNote": "Telefonnummer oder Telegram genügt",
+  "consent": "Ich bin mit der Verarbeitung meiner Daten einverstanden, damit man mich kontaktieren kann",
+  "policy": "Datenschutzerklärung",
+  "send": "Ergebnis ansehen",
+  "sending": "Wird gesendet…",
+  "errName": "Bitte gib deinen Namen an.",
+  "errContact": "Bitte gib Telefon oder Telegram an.",
+  "errConsent": "Bitte bestätige die Einwilligung.",
+  "errNet": "Senden fehlgeschlagen. Prüfe deine Verbindung und versuche es erneut.",
+  "thanks": "Danke! Ich habe deinen Kontakt.",
+  "tg": "Per Telegram schreiben",
+  "wa": "Per WhatsApp schreiben",
+  "guide": "Kostenlosen Guide holen",
+  "again": "Quiz erneut machen",
+  "msg": "Hallo! Ich habe das Quiz auf der Website gemacht: {score} Punkte. Ich möchte eine persönliche Berechnung meines Vorteils mit TURBO."
+ },
+ "res": {
+  "hot": {
+   "title": "Du bist fast bereit für TURBO",
+   "text": "Nach deinen Antworten bist du praktisch schon bereit für TURBO. Du entscheidest schnell und bringst Interesse, Möglichkeiten und ein Verständnis für den Vorteil mit. Hinterlasse deinen Kontakt – ich berechne persönlich deine Ersparnis und melde mich innerhalb einer Stunde mit den Details zum Start."
+  },
+  "warm": {
+   "title": "MWR Life passt zu dir",
+   "text": "Das Format von MWR Life passt auf jeden Fall zu dir, aber es scheint ein paar Fragen zu geben, auf die du vor der Entscheidung eine Antwort möchtest. Lass uns in einem kurzen Gespräch alle Zweifel ausräumen – ich zeige dir die Zahlen an deinem Beispiel."
+  },
+  "cold": {
+   "title": "Sparen auf Reisen liegt dir am Herzen",
+   "text": "Es sieht so aus, als interessiere dich das Thema Sparen auf Reisen derzeit mehr als ein vollwertiges Abo – und das ist völlig in Ordnung. Hier ist ein kostenloser Guide mit Buchungstricks, und wenn du bereit für mehr bist, bin ich für dich da."
+  },
+  "not_target": {
+   "title": "Danke für deine Antworten!",
+   "text": "Danke für deine Antworten! Es sieht so aus, als sei jetzt nicht der passende Zeitpunkt für dieses Angebot – und das ist okay. Wenn sich etwas ändert, weißt du, wo du mich findest."
+  }
+ }
+}

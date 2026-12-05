@@ -1,0 +1,196 @@
+{
+ "q": {
+  "Q1": "¿Te gusta viajar o sueñas con viajar más a menudo?",
+  "Q2": "¿Has salido de vacaciones al menos una vez en el último año?",
+  "Q3": "¿Te molesta pagar precios inflados al reservar un hotel o un viaje?",
+  "Q4": "¿Te gustaría viajar más a menudo si costara menos?",
+  "Q5": "¿Tienes una lista de lugares a los que sueñas ir desde hace tiempo, pero lo vas dejando por el precio?",
+  "Q6": "¿Usas páginas como Booking, Skyscanner o Aviasales para buscar precios?",
+  "Q7": "¿Alguna vez has comparado el precio del mismo hotel en distintas plataformas?",
+  "Q8": "¿Conoces esa sensación de «lo encontré más barato justo después de reservar»?",
+  "Q9": "¿Te gustaría tener acceso a precios mayoristas de hoteles, como los de las agencias de viajes?",
+  "Q10": "¿Quieres saber cómo ahorrar hasta un 70 % en hoteles de todo el mundo?",
+  "Q11": "¿Tienes unos ingresos estables (sueldo, negocio, freelance)?",
+  "Q12": "¿Puedes destinar entre 50 y 100 euros a una suscripción sin apretar demasiado tu presupuesto?",
+  "Q13": "¿Has pagado alguna vez suscripciones (Netflix, gimnasio, cursos, servicios)?",
+  "Q14": "¿Entiendes la diferencia entre un «gasto» y una «inversión que se amortiza»?",
+  "Q15": "¿Considerarías una compra si se amortizara ya en tu primer viaje?",
+  "Q16": "¿Es importante para ti ver cifras concretas de ahorro antes de pagar?",
+  "Q17": "¿Tienes una tarjeta bancaria para pagar online?",
+  "Q18": "¿Decides rápido una compra cuando ves un beneficio claro?",
+  "Q19": "¿Estarías listo/a para contratar una suscripción hoy o mañana si te convence el beneficio?",
+  "Q20": "¿Tienes ahora mismo dinero ahorrado «para viajes»?",
+  "Q21": "¿Te interesa no solo ahorrar en viajes, sino también ganar dinero con ello?",
+  "Q22": "¿Estás buscando ahora activamente una fuente extra de ingresos?",
+  "Q23": "¿Te gustaría ganar dinero recomendando algo que usas tú mismo/a?",
+  "Q24": "¿Tienes un círculo de conocidos a los que también les gusta viajar?",
+  "Q25": "¿Estarías dispuesto/a a dedicar 3–5 horas a la semana a desarrollar un ingreso extra?",
+  "Q26": "¿Te basta con que la suscripción se pague sola con tus propios viajes?",
+  "Q27": "¿Recomendarías el servicio a un amigo si te gusta, incluso sin bonificación?",
+  "Q28": "¿Es importante para ti que el producto tenga un área personal clara y soporte?",
+  "Q29": "¿Has probado antes clubes de viajes o servicios parecidos?",
+  "Q30": "¿Te gustaría saber cómo funciona exactamente el programa de bonificaciones?",
+  "Q31": "¿Conoces el formato de los programas «de club» o de socios (no necesariamente MWR)?",
+  "Q32": "¿Tuviste antes experiencia en marketing en red (de cualquier empresa)?",
+  "Q33": "¿Fue una experiencia más bien positiva?",
+  "Q34": "¿Te asusta la expresión «marketing en red» por sí sola?",
+  "Q35": "¿Te importa más el producto en sí (ahorro en viajes) que el modelo de negocio que lo rodea?",
+  "Q36": "¿Entiendes que puedes usar solo los descuentos, sin vender nada en absoluto?",
+  "Q37": "¿Estarías dispuesto/a a probar primero el producto tú mismo/a y solo después decidir sobre los ingresos con él?",
+  "Q38": "¿Te importan las opiniones de personas reales que ya usan el servicio?",
+  "Q39": "¿Estarías dispuesto/a a ver una presentación breve para entender cómo funciona todo de verdad?",
+  "Q40": "¿Tomas tú mismo/a las decisiones o necesitas consultar con alguien antes de comprar?",
+  "Q41": "Cuando ves una oferta ventajosa, ¿sueles actuar enseguida o lo dejas para después?",
+  "Q42": "¿Te gusta ser de los primeros en probar algo nuevo y ventajoso?",
+  "Q43": "¿Te motiva que la oferta sea limitada (promoción, bono de lanzamiento)?",
+  "Q44": "¿Haces este test con la intención de informarte de verdad, y no solo por curiosidad?",
+  "Q45": "¿Estarías dispuesto/a a dedicar 15 minutos a una llamada breve con un gestor si la oferta es ventajosa?",
+  "Q46": "¿Qué te resulta más cómodo: una llamada, un mensajero o una videollamada?",
+  "Q47": "¿Buscas ahora precisamente nuevas oportunidades (no solo por curiosidad ociosa)?",
+  "Q48": "¿Tienes una fecha o motivo concreto (vacaciones, aniversario, cumpleaños importante) para el que quieras planificar un viaje?",
+  "Q49": "¿Estarías dispuesto/a a decidir en las próximas 48 horas si ves que la oferta te encaja?",
+  "Q50": "Valora del 1 al 10 cuánto te interesa este tema ahora mismo",
+  "Q51": "¿Habías oído antes hablar de las suscripciones de viajes de club (no importa cuáles)?",
+  "Q52": "¿Tienes en la cabeza una comparación: «reserva normal» frente a «precio de club»?",
+  "Q53": "¿Te resultaría útil ver un ejemplo real de ahorro en un hotel concreto?",
+  "Q54": "¿Usas programas de fidelidad de hoteles o aerolíneas?",
+  "Q55": "¿Qué te importa más: acumular puntos o millas, o un precio bajo desde el principio?",
+  "Q56": "¿Te convence lo que pagas ahora por tus viajes?",
+  "Q57": "¿Estarías dispuesto/a a comparar el precio de tu próximo viaje a través del sistema de club y en una web normal?",
+  "Q58": "¿Tienes algún viaje planeado en los próximos 3–6 meses?",
+  "Q59": "Si ahorraras 300–500 euros en ese viaje, ¿sería algo significativo para ti?",
+  "Q60": "¿Quieres conocer ahora mismo el precio exacto y las condiciones de TURBO?",
+  "Q61": "¿Tienes un círculo social amplio (amigos, compañeros, seguidores)?",
+  "Q62": "¿Compartes a menudo hallazgos (descuentos, trucos) con tu entorno?",
+  "Q63": "¿Te gustaría que tus amigos te dieran las gracias por enseñarles a ahorrar?",
+  "Q64": "¿Prefieres aprovechar una ventaja en silencio, solo para ti?",
+  "Q65": "¿Tienes 2–3 personas a las que seguro recomendarías un servicio ventajoso?",
+  "Q66": "¿Te atrae la idea de «viajar más barato junto con amigos»?",
+  "Q67": "¿Tienes redes sociales donde compartes tus viajes y fotos?",
+  "Q68": "¿Estarías dispuesto/a a dar ejemplo a tu entorno siendo «el primero en probarlo»?",
+  "Q69": "¿Es importante para ti que la empresa tenga un gestor o soporte claro que hable tu idioma?",
+  "Q70": "¿Confías más en las recomendaciones personales de conocidos que en la publicidad?",
+  "Q71": "¿Cuánto tiempo a la semana estarías dispuesto/a a dedicar a una nueva fuente de ahorro o de ingresos?",
+  "Q72": "¿Te encaja el formato «lo configuro una vez y simplemente lo uso», sin acciones activas?",
+  "Q73": "¿Estarías dispuesto/a a ver un vídeo breve (10–15 minutos) sobre cómo funciona todo?",
+  "Q74": "¿Estarías dispuesto/a a dedicar tiempo a una incorporación y formación completas durante la primera semana?",
+  "Q75": "¿Te resulta más cómodo aprender por tu cuenta con materiales o con un mentor?",
+  "Q76": "¿Trabajas o llevas tu negocio con horario flexible o fijo?",
+  "Q77": "¿Tienes experiencia con el trabajo remoto o con herramientas online (Zoom, mensajería, redes sociales)?",
+  "Q78": "¿Estarías dispuesto/a a reservar al menos 20–30 minutos para una llamada con un gestor esta semana?",
+  "Q79": "¿Te vendría bien que el alta y la puesta en marcha lleven menos de 15 minutos?",
+  "Q80": "¿Estarías dispuesto/a a empezar a usar el servicio justo después del alta, sin pensarlo mucho?",
+  "Q81": "¿Sabes que ahora mismo en TURBO hay condiciones de lanzamiento que no durarán para siempre?",
+  "Q82": "¿Te motiva que haya una fecha límite clara para decidir?",
+  "Q83": "¿Estarías dispuesto/a a reservar una consulta en las próximas 24 horas?",
+  "Q84": "Si te demuestran que la ventaja es evidente, ¿estarías dispuesto/a a contratar TURBO en la propia llamada?",
+  "Q85": "¿Necesitas «consultarlo con la almohada» o decides en el momento?",
+  "Q86": "¿Hay algo (aparte del dinero) que podría frenarte a la hora de decidir hoy?",
+  "Q87": "¿Qué es exactamente lo que te genera dudas: el precio, la confianza en la empresa u otra cosa?",
+  "Q88": "¿Te gustaría que un gestor responda personalmente a tus preguntas concretas?",
+  "Q89": "¿Te vendría bien tener 3 días para conocer el área personal antes de pagar por completo?",
+  "Q90": "¿Quieres recibir ahora mismo un cálculo personal de tu beneficio con TURBO?",
+  "Q91": "Confirma: te interesa ahorrar en viajes.",
+  "Q92": "Confirma: tienes posibilidad económica para una suscripción.",
+  "Q93": "Confirma: no te asusta el formato de un programa de club o de red.",
+  "Q94": "Confirma: estás dispuesto/a a probar el servicio pronto (no «algún día»).",
+  "Q95": "Confirma: decides tú mismo/a la compra (o casi siempre).",
+  "Q96": "Confirma: tienes un motivo o un viaje planeado en los próximos meses.",
+  "Q97": "Confirma: te importa la posibilidad de ganar dinero con recomendaciones, no solo el ahorro personal.",
+  "Q98": "Confirma: quieres recibir una consulta personal sobre TURBO.",
+  "Q99": "Confirma: si las condiciones te convencen, estás dispuesto/a a contratar la suscripción en 48 horas.",
+  "Q100": "¡Casi listo! Deja tu contacto y te mostraré tu resultado."
+ },
+ "o": {
+  "Q40": {
+   "self": "Decido yo",
+   "consult": "Necesito consultarlo"
+  },
+  "Q41": {
+   "now": "Enseguida",
+   "later": "Lo dejo para después"
+  },
+  "Q46": {
+   "call": "Por llamada",
+   "messenger": "Por mensajería",
+   "video": "Por vídeo"
+  },
+  "Q50": {
+   "high": "7 o más",
+   "low": "Menos de 7"
+  },
+  "Q55": {
+   "price": "Precio bajo desde el principio",
+   "bonus": "Bonificaciones"
+  },
+  "Q71": {
+   "lt1": "Menos de una hora",
+   "h1_3": "1–3 horas",
+   "gt3": "Más de 3 horas"
+  },
+  "Q75": {
+   "self": "Por mi cuenta con materiales",
+   "mentor": "Con un mentor"
+  },
+  "Q76": {
+   "flexible": "Horario flexible",
+   "fixed": "Horario fijo"
+  },
+  "Q85": {
+   "moment": "En el momento",
+   "time": "Necesito tiempo"
+  },
+  "Q86": {
+   "none": "No, nada",
+   "doubts": "Sí, tengo dudas"
+  },
+  "Q87": {
+   "price": "El precio",
+   "trust": "La confianza en la empresa",
+   "other": "Otra cosa"
+  }
+ },
+ "ui": {
+  "yes": "Sí",
+  "no": "No",
+  "back": "Atrás",
+  "restart": "Empezar de nuevo",
+  "progress": "Progreso del test",
+  "name": "Nombre",
+  "phone": "Teléfono",
+  "telegram": "Telegram",
+  "contactNote": "Basta con indicar teléfono o Telegram",
+  "consent": "Acepto el tratamiento de mis datos para que se pongan en contacto conmigo",
+  "policy": "Política de privacidad",
+  "send": "Ver mi resultado",
+  "sending": "Enviando…",
+  "errName": "Indica tu nombre.",
+  "errContact": "Indica un teléfono o tu Telegram.",
+  "errConsent": "Marca la casilla de consentimiento.",
+  "errNet": "No se pudo enviar. Revisa tu conexión e inténtalo de nuevo.",
+  "thanks": "¡Gracias! Ya tengo tu contacto.",
+  "tg": "Escríbeme por Telegram",
+  "wa": "Escríbeme por WhatsApp",
+  "guide": "Obtener la guía gratuita",
+  "again": "Repetir el test",
+  "msg": "¡Hola! Hice el test en la web: {score} puntos. Quiero un cálculo personal de mi beneficio con TURBO."
+ },
+ "res": {
+  "hot": {
+   "title": "Estás casi listo/a para TURBO",
+   "text": "Según tus respuestas, ya estás prácticamente listo/a para TURBO. Decides rápido y tienes interés, posibilidades y comprensión del beneficio. Deja tu contacto: calcularé personalmente tu ahorro y me pondré en contacto contigo en una hora con los detalles para empezar."
+  },
+  "warm": {
+   "title": "MWR Life te encaja",
+   "text": "El formato de MWR Life te encaja sin duda, pero parece que hay un par de preguntas que quieres resolver antes de decidir. Disipemos todas las dudas en una llamada breve y te mostraré las cifras con tu propio ejemplo."
+  },
+  "cold": {
+   "title": "El ahorro en viajes te interesa",
+   "text": "Parece que ahora te interesa más el tema del ahorro en viajes que una suscripción completa, y está perfecto. Aquí tienes una guía gratuita con trucos para reservar y, cuando estés listo/a para más, aquí estaré."
+  },
+  "not_target": {
+   "title": "¡Gracias por tus respuestas!",
+   "text": "¡Gracias por tus respuestas! Parece que ahora no es el mejor momento para esta propuesta, y no pasa nada. Si algo cambia, ya sabes dónde encontrarme."
+  }
+ }
+}
