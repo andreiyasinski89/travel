@@ -235,8 +235,10 @@
   page = !page ? 'index.html' : (/\.html$/.test(page) ? page : page + '.html');
   const LANGS = [['ru', 'RU', 'Русский'], ['en', 'EN', 'English'], ['uk', 'UA', 'Українська'], ['pl', 'PL', 'Polski'], ['de', 'DE', 'Deutsch'], ['es', 'ES', 'Español'], ['zh', 'ZH', '中文'], ['hi', 'HI', 'हिन्दी']];
   const langHref = code => (LANG === 'ru' ? '' : '../') + (code === 'ru' ? '' : code + '/') + page + location.hash;
+  // on the home page "Why MWR" scrolls to the 17-advantages section; everywhere else it opens why-mwr.html
+  const navHref = h => (h === 'why-mwr.html' && page === 'index.html' && document.getElementById('advantages')) ? '#advantages' : h;
   const navLinks = (cls, active) => links.map(([h, t]) =>
-    `<a href="${h}" class="${cls} ${h === page ? active : ''}">${t}</a>`).join('');
+    `<a href="${navHref(h)}" class="${cls} ${h === page ? active : ''}">${t}</a>`).join('');
 
   const logo = `<a href="index.html" class="flex items-center gap-2 font-display text-xs font-semibold text-ocean max-[339px]:text-[10.5px] min-[400px]:text-sm">
       <span class="h-8 w-8">${ART.compass}</span><span class="whitespace-nowrap leading-tight">${T('Клуб умных<br>путешествий', 'Smart Travel<br>Club')}</span></a>`;

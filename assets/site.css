@@ -168,3 +168,4 @@ details[open] .chev { transform: rotate(180deg); }
 .adv-card:hover { transform: translateY(-6px); box-shadow: 0 22px 44px -16px rgba(8,41,63,.5); }
 .adv-card:hover .adv-ic { animation: wiggle .7s ease-in-out; }
 @media (prefers-reduced-motion: reduce) { .adv-card:hover { transform: none; } .adv-card:hover .adv-ic { animation: none; } }
+#advantages { scroll-margin-top: 6rem; }   /* the home page nav link scrolls here: keep the heading clear of the fixed header */
