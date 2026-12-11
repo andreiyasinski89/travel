@@ -47,12 +47,14 @@
     }
     function back(state) { return { path: state.path.slice(0, -1) }; }
 
-    /* "Conditional" progress: the position of the current question in the 1..100 order, never reaching 100 before the end. */
+    /* "Conditional" progress: the position of the current question in the tree's `order` list, never reaching 100 before the end. */
     function progress(state) {
       var a = analyze(state);
       if (a.ended || a.finished) return 100;
       if (!a.cur) return 0;
-      return Math.max(0, Math.min(97, num(a.cur) - 1));
+      var ord = tree.order, i = ord ? ord.indexOf(a.cur) : -1;
+      if (i < 0) return Math.max(0, Math.min(97, num(a.cur) - 1));
+      return Math.round(i / ord.length * 97);
     }
 
     /* Compact path string for the lead: "1:Y 2:N 40:consult ..." */

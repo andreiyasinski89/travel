@@ -12,14 +12,16 @@ const ok = m => console.log('ok    ' + m);
 
 /* ---- tree ---- */
 const ids = Object.keys(tree.q);
-if (ids.length !== 100) fail('expected 100 questions, found ' + ids.length);
-for (let i = 1; i <= 100; i++) if (!tree.q['Q' + i]) fail('missing Q' + i);
+const order = tree.order || ids;
+const QCOUNT = ids.length - 1;                                   // questions without the contact step
+if (QCOUNT < 15 || QCOUNT > 20) fail('expected 15-20 questions, found ' + QCOUNT);
+if (order.length !== ids.length || order.some(i => !tree.q[i])) fail('tree.order does not match the questions');
 for (const [id, n] of Object.entries(tree.q)) {
   if (n.type === 'contact') continue;
   if (!n.options || n.options.length < 2) { fail(id + ' has no options'); continue; }
   for (const o of n.options) {
     if (o.next && !tree.q[o.next]) fail(id + '.' + o.id + ' -> unknown ' + o.next);
-    if (o.next && parseInt(o.next.slice(1)) <= parseInt(id.slice(1))) fail(id + '.' + o.id + ' goes backwards to ' + o.next);
+    if (o.next && order.indexOf(o.next) <= order.indexOf(id)) fail(id + '.' + o.id + ' goes backwards to ' + o.next);
     if (!o.next && !o.result) fail(id + '.' + o.id + ' is a dead end');
     if (o.result && id !== tree.start) fail(id + '.' + o.id + ' ends the quiz early (only ' + tree.start + ' may)');
   }
@@ -29,7 +31,7 @@ const seen = new Set();
 (function walk(id) { if (seen.has(id)) return; seen.add(id); const n = tree.q[id]; (n.options || []).forEach(o => o.next && walk(o.next)); })(tree.start);
 ids.filter(i => !seen.has(i)).forEach(i => fail(i + ' unreachable'));
 if (!seen.has(tree.contact)) fail('contact question unreachable');
-ok('tree: 100 questions, all links valid, all reachable, no early exits except ' + tree.start);
+ok('tree: ' + QCOUNT + ' questions + contact step, all links valid, all reachable, no early exits except ' + tree.start);
 
 /* ---- languages ---- */
 for (const l of LANGS) {
@@ -42,7 +44,7 @@ for (const l of LANGS) {
   for (const k of ['yes', 'no', 'back', 'restart', 'progress', 'name', 'phone', 'telegram', 'consent', 'policy', 'send', 'sending', 'errName', 'errContact', 'errConsent', 'errNet', 'thanks', 'tg', 'wa', 'again', 'msg'])
     if (!d.ui[k]) fail(l + ': no ui.' + k);
   if (/\bMLM\b|сетев/i.test(JSON.stringify(d.res))) fail(l + ': result text mentions MLM / network marketing');
-  if (Object.keys(d.q).length !== 100) fail(l + ': has ' + Object.keys(d.q).length + ' questions');
+  if (Object.keys(d.q).length !== ids.length) fail(l + ': has ' + Object.keys(d.q).length + ' question texts, tree has ' + ids.length);
 }
 ok('languages: ' + LANGS.join(', ') + ' have every question, option, result and UI string');
 
@@ -82,7 +84,7 @@ eq('Q1=NO segment', sm.segment, 'not_target');
 eq('Q1=NO has no contact step', r.a.atContact, false);
 
 // 4. boundaries of the segments
-for (const [sc, want] of [[0, 'not_target'], [7, 'not_target'], [8, 'cold'], [17, 'cold'], [18, 'warm'], [25, 'warm'], [26, 'hot'], [73, 'hot']])
+for (const [sc, want] of [[0, 'not_target'], [2, 'not_target'], [3, 'cold'], [6, 'cold'], [7, 'warm'], [9, 'warm'], [10, 'hot'], [27, 'hot']])
   eq('segmentOf(' + sc + ')', Core.segmentOf(sc), want);
 
 // 5. Back rolls the score back exactly

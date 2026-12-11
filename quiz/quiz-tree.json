@@ -1,19 +1,40 @@
 {
- "version": 1,
+ "version": 2,
  "start": "Q1",
  "contact": "Q100",
+ "order": [
+  "Q1",
+  "Q3",
+  "Q58",
+  "Q12",
+  "Q13",
+  "Q15",
+  "Q18",
+  "Q21",
+  "Q22",
+  "Q25",
+  "Q36",
+  "Q37",
+  "Q40",
+  "Q41",
+  "Q45",
+  "Q46",
+  "Q49",
+  "Q50",
+  "Q100"
+ ],
  "segments": [
   {
    "key": "hot",
-   "min": 26
+   "min": 10
   },
   {
    "key": "warm",
-   "min": 18
+   "min": 7
   },
   {
    "key": "cold",
-   "min": 8
+   "min": 3
   },
   {
    "key": "not_target",
@@ -21,10 +42,7 @@
   }
  ],
  "info": [
-  "Q46",
-  "Q75",
-  "Q76",
-  "Q87"
+  "Q46"
  ],
  "interest": "Q50",
  "q": {
@@ -36,7 +54,7 @@
     {
      "id": "yes",
      "points": 0,
-     "next": "Q2"
+     "next": "Q3"
     },
     {
      "id": "no",
@@ -46,155 +64,33 @@
     }
    ]
   },
-  "Q2": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 0,
-     "next": "Q3"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q3"
-    }
-   ]
-  },
   "Q3": {
    "type": "yes_no",
    "options": [
     {
      "id": "yes",
      "points": 1,
-     "next": "Q4"
+     "next": "Q58"
     },
     {
      "id": "no",
      "points": 0,
-     "next": "Q4"
+     "next": "Q58"
     }
    ]
   },
-  "Q4": {
+  "Q58": {
    "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q5"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q21"
-    }
-   ]
-  },
-  "Q5": {
-   "type": "yes_no",
-   "trigger": true,
    "options": [
     {
      "id": "yes",
      "points": 2,
-     "next": "Q6"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q6"
-    }
-   ]
-  },
-  "Q6": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q7"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q7"
-    }
-   ]
-  },
-  "Q7": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q8"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q8"
-    }
-   ]
-  },
-  "Q8": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q9"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q9"
-    }
-   ]
-  },
-  "Q9": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q10"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q11"
-    }
-   ]
-  },
-  "Q10": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q11"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q11"
-    }
-   ]
-  },
-  "Q11": {
-   "type": "yes_no",
-   "gate": true,
-   "options": [
-    {
-     "id": "yes",
-     "points": 0,
      "next": "Q12"
     },
     {
      "id": "no",
      "points": 0,
-     "next": "Q15"
+     "next": "Q12"
     }
    ]
   },
@@ -209,7 +105,7 @@
     {
      "id": "no",
      "points": 0,
-     "next": "Q15"
+     "next": "Q13"
     }
    ]
   },
@@ -220,61 +116,16 @@
     {
      "id": "yes",
      "points": 2,
-     "next": "Q14"
+     "next": "Q15"
     },
     {
      "id": "no",
      "points": 0,
-     "next": "Q14"
-    }
-   ]
-  },
-  "Q14": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q16"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q16"
+     "next": "Q15"
     }
    ]
   },
   "Q15": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q16"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q21"
-    }
-   ]
-  },
-  "Q16": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q17"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q17"
-    }
-   ]
-  },
-  "Q17": {
    "type": "yes_no",
    "options": [
     {
@@ -295,36 +146,6 @@
     {
      "id": "yes",
      "points": 2,
-     "next": "Q19"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q19"
-    }
-   ]
-  },
-  "Q19": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q20"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q20"
-    }
-   ]
-  },
-  "Q20": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
      "next": "Q21"
     },
     {
@@ -345,7 +166,7 @@
     {
      "id": "no",
      "points": 0,
-     "next": "Q26"
+     "next": "Q22"
     }
    ]
   },
@@ -356,36 +177,6 @@
     {
      "id": "yes",
      "points": 2,
-     "next": "Q23"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q23"
-    }
-   ]
-  },
-  "Q23": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q24"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q24"
-    }
-   ]
-  },
-  "Q24": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
      "next": "Q25"
     },
     {
@@ -401,157 +192,6 @@
     {
      "id": "yes",
      "points": 2,
-     "next": "Q31"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q31"
-    }
-   ]
-  },
-  "Q26": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q27"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q27"
-    }
-   ]
-  },
-  "Q27": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q28"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q28"
-    }
-   ]
-  },
-  "Q28": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q29"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q29"
-    }
-   ]
-  },
-  "Q29": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q30"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q30"
-    }
-   ]
-  },
-  "Q30": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q31"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q31"
-    }
-   ]
-  },
-  "Q31": {
-   "type": "yes_no",
-   "gate": true,
-   "options": [
-    {
-     "id": "yes",
-     "points": 0,
-     "next": "Q32"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q35"
-    }
-   ]
-  },
-  "Q32": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q33"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q34"
-    }
-   ]
-  },
-  "Q33": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q36"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q34"
-    }
-   ]
-  },
-  "Q34": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 0,
-     "next": "Q39"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q36"
-    }
-   ]
-  },
-  "Q35": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
      "next": "Q36"
     },
     {
@@ -583,42 +223,12 @@
     {
      "id": "yes",
      "points": 2,
-     "next": "Q38"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q38"
-    }
-   ]
-  },
-  "Q38": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
      "next": "Q40"
     },
     {
      "id": "no",
      "points": 0,
      "next": "Q40"
-    }
-   ]
-  },
-  "Q39": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q40"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q51"
     }
    ]
   },
@@ -646,56 +256,10 @@
     {
      "id": "now",
      "points": 2,
-     "next": "Q42"
-    },
-    {
-     "id": "later",
-     "points": 0,
-     "next": "Q43"
-    }
-   ]
-  },
-  "Q42": {
-   "type": "yes_no",
-   "trigger": true,
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q44"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q44"
-    }
-   ]
-  },
-  "Q43": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q44"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q44"
-    }
-   ]
-  },
-  "Q44": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
      "next": "Q45"
     },
     {
-     "id": "no",
+     "id": "later",
      "points": 0,
      "next": "Q45"
     }
@@ -712,7 +276,7 @@
     {
      "id": "no",
      "points": 0,
-     "next": "Q47"
+     "next": "Q46"
     }
    ]
   },
@@ -723,45 +287,15 @@
     {
      "id": "call",
      "points": 0,
-     "next": "Q47"
+     "next": "Q49"
     },
     {
      "id": "messenger",
      "points": 0,
-     "next": "Q47"
-    },
-    {
-     "id": "video",
-     "points": 0,
-     "next": "Q47"
-    }
-   ]
-  },
-  "Q47": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q48"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q48"
-    }
-   ]
-  },
-  "Q48": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
      "next": "Q49"
     },
     {
-     "id": "no",
+     "id": "video",
      "points": 0,
      "next": "Q49"
     }
@@ -789,763 +323,10 @@
     {
      "id": "high",
      "points": 2,
-     "next": "Q51"
-    },
-    {
-     "id": "low",
-     "points": 0,
-     "next": "Q51"
-    }
-   ]
-  },
-  "Q51": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 0,
-     "next": "Q52"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q54"
-    }
-   ]
-  },
-  "Q52": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q53"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q53"
-    }
-   ]
-  },
-  "Q53": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q57"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q57"
-    }
-   ]
-  },
-  "Q54": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q55"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q55"
-    }
-   ]
-  },
-  "Q55": {
-   "type": "choice",
-   "options": [
-    {
-     "id": "price",
-     "points": 1,
-     "next": "Q56"
-    },
-    {
-     "id": "bonus",
-     "points": 1,
-     "next": "Q56"
-    }
-   ]
-  },
-  "Q56": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 0,
-     "next": "Q57"
-    },
-    {
-     "id": "no",
-     "points": 1,
-     "next": "Q57"
-    }
-   ]
-  },
-  "Q57": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q58"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q58"
-    }
-   ]
-  },
-  "Q58": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q59"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q59"
-    }
-   ]
-  },
-  "Q59": {
-   "type": "yes_no",
-   "trigger": true,
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q60"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q60"
-    }
-   ]
-  },
-  "Q60": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q91"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q61"
-    }
-   ]
-  },
-  "Q61": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 0,
-     "next": "Q62"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q65"
-    }
-   ]
-  },
-  "Q62": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q63"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q64"
-    }
-   ]
-  },
-  "Q63": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q66"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q66"
-    }
-   ]
-  },
-  "Q64": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 0,
-     "next": "Q66"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q66"
-    }
-   ]
-  },
-  "Q65": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q66"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q66"
-    }
-   ]
-  },
-  "Q66": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q67"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q67"
-    }
-   ]
-  },
-  "Q67": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q68"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q68"
-    }
-   ]
-  },
-  "Q68": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q69"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q69"
-    }
-   ]
-  },
-  "Q69": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q70"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q70"
-    }
-   ]
-  },
-  "Q70": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q71"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q71"
-    }
-   ]
-  },
-  "Q71": {
-   "type": "choice",
-   "options": [
-    {
-     "id": "lt1",
-     "points": 0,
-     "next": "Q72"
-    },
-    {
-     "id": "h1_3",
-     "points": 1,
-     "next": "Q73"
-    },
-    {
-     "id": "gt3",
-     "points": 2,
-     "next": "Q74"
-    }
-   ]
-  },
-  "Q72": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q75"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q75"
-    }
-   ]
-  },
-  "Q73": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q75"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q75"
-    }
-   ]
-  },
-  "Q74": {
-   "type": "yes_no",
-   "trigger": true,
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q75"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q75"
-    }
-   ]
-  },
-  "Q75": {
-   "type": "choice",
-   "info": true,
-   "options": [
-    {
-     "id": "self",
-     "points": 0,
-     "next": "Q76"
-    },
-    {
-     "id": "mentor",
-     "points": 0,
-     "next": "Q76"
-    }
-   ]
-  },
-  "Q76": {
-   "type": "choice",
-   "info": true,
-   "options": [
-    {
-     "id": "flexible",
-     "points": 0,
-     "next": "Q77"
-    },
-    {
-     "id": "fixed",
-     "points": 0,
-     "next": "Q77"
-    }
-   ]
-  },
-  "Q77": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q78"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q78"
-    }
-   ]
-  },
-  "Q78": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q79"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q80"
-    }
-   ]
-  },
-  "Q79": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q80"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q80"
-    }
-   ]
-  },
-  "Q80": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q81"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q81"
-    }
-   ]
-  },
-  "Q81": {
-   "type": "yes_no",
-   "trigger": true,
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q82"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q82"
-    }
-   ]
-  },
-  "Q82": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q83"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q83"
-    }
-   ]
-  },
-  "Q83": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q84"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q85"
-    }
-   ]
-  },
-  "Q84": {
-   "type": "yes_no",
-   "trigger": true,
-   "options": [
-    {
-     "id": "yes",
-     "points": 3,
-     "next": "Q91"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q85"
-    }
-   ]
-  },
-  "Q85": {
-   "type": "choice",
-   "options": [
-    {
-     "id": "moment",
-     "points": 1,
-     "next": "Q86"
-    },
-    {
-     "id": "time",
-     "points": 0,
-     "next": "Q87"
-    }
-   ]
-  },
-  "Q86": {
-   "type": "choice",
-   "options": [
-    {
-     "id": "none",
-     "points": 1,
-     "next": "Q88"
-    },
-    {
-     "id": "doubts",
-     "points": 0,
-     "next": "Q87"
-    }
-   ]
-  },
-  "Q87": {
-   "type": "choice",
-   "info": true,
-   "options": [
-    {
-     "id": "price",
-     "points": 0,
-     "next": "Q88"
-    },
-    {
-     "id": "trust",
-     "points": 0,
-     "next": "Q88"
-    },
-    {
-     "id": "other",
-     "points": 0,
-     "next": "Q88"
-    }
-   ]
-  },
-  "Q88": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q89"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q89"
-    }
-   ]
-  },
-  "Q89": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q90"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q90"
-    }
-   ]
-  },
-  "Q90": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q91"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q91"
-    }
-   ]
-  },
-  "Q91": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q92"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q92"
-    }
-   ]
-  },
-  "Q92": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q93"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q93"
-    }
-   ]
-  },
-  "Q93": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q94"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q94"
-    }
-   ]
-  },
-  "Q94": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q95"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q95"
-    }
-   ]
-  },
-  "Q95": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q96"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q96"
-    }
-   ]
-  },
-  "Q96": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q97"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q97"
-    }
-   ]
-  },
-  "Q97": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 1,
-     "next": "Q98"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q98"
-    }
-   ]
-  },
-  "Q98": {
-   "type": "yes_no",
-   "options": [
-    {
-     "id": "yes",
-     "points": 2,
-     "next": "Q99"
-    },
-    {
-     "id": "no",
-     "points": 0,
-     "next": "Q99"
-    }
-   ]
-  },
-  "Q99": {
-   "type": "yes_no",
-   "trigger": true,
-   "options": [
-    {
-     "id": "yes",
-     "points": 3,
      "next": "Q100"
     },
     {
-     "id": "no",
+     "id": "low",
      "points": 0,
      "next": "Q100"
     }

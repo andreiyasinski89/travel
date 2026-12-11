@@ -1,4 +1,4 @@
-/* Sales quiz (up to 100 yes/no questions) - one shared file for all 8 language versions of quiz.html.
+/* Sales quiz (18 short questions + contact step, mostly yes/no) - one shared file for all 8 language versions of quiz.html.
    Structure and scoring: quiz/quiz-tree.json (language independent) + assets/quiz-core.js (logic, also used by quiz/test-quiz.js).
    Texts: quiz/i18n/<lang>.json.  State (the list of answers) lives in sessionStorage, so a refresh or a language switch continues where the visitor stopped.
    GA4 events (through window.clubTrack): quiz_start, quiz_step, quiz_complete, quiz_lead_form, quiz_lead_telegram, quiz_lead_whatsapp. */
